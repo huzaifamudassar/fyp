@@ -1,0 +1,9 @@
+FROM public.ecr.aws/lambda/nodejs:22
+
+COPY aws/admin/package.json aws/admin/package-lock.json ./
+RUN npm ci --omit=dev
+
+COPY aws/admin ${LAMBDA_TASK_ROOT}/aws/admin
+COPY functions/src ${LAMBDA_TASK_ROOT}/functions/src
+
+CMD ["aws/admin/handler.handler"]

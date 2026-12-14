@@ -1,0 +1,1 @@
+{"dependencies":{"@aws-sdk/client-ssm":"3.1164.0","firebase-admin":"14.5.0"},"engines":{"node":"22"},"name":"smart-safety-aws-admin","overrides":{"glob":"14.0.4","jose":"5.10.0","minimatch":"11.0.5","rimraf":"6.1.4"},"private":true,"scripts":{"test":"node --test test/admin_actions_service.test.js test/runtime_import.test.js"},"type":"module","version":"1.0.0"}

@@ -1,0 +1,21 @@
+{
+  "name": "smart-safety-functions",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22"
+  },
+  "main": "index.js",
+  "scripts": {
+    "test": "node scripts/run-tests.js"
+  },
+  "dependencies": {
+    "@firebase/app": "^0.16.2",
+    "firebase-admin": "14.2.0",
+    "firebase-functions": "7.3.2",
+    "google-auth-library": "10.3.0"
+  },
+  "overrides": {
+    "uuid": "11.1.1"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1048780948475",
+    "firebase_url": "https://smart-safety-331d6-default-rtdb.firebaseio.com",
+    "project_id": "smart-safety-331d6",
+    "storage_bucket": "smart-safety-331d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048780948475:android:45c469eed1eccfa704415e",
+        "android_client_info": {
+          "package_name": "com.example.smart_safety"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcqSm0MH5g5MIZ0Ymup5ZzgAOS5o5XUqk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
